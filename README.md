@@ -2,7 +2,7 @@
 
 给 [dsh-pet](https://github.com/PC2005-cloud/dsh-pet) 桌宠加一个右键菜单「**花生衣柜**」：点一下，整套衣服 + 动画一起换；「原版主宠」一键切回。
 
-当前版本：**v0.3.1**（2026-12-25）· 已提交 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 社区插件列表收录（审核中）；还没上 npm。
+当前版本：**v0.3.1**（2026-12-25）· 已上 GitHub：[Huasheng130828/huasheng-wardrobe](https://github.com/Huasheng130828/huasheng-wardrobe) · [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 社区列表收录 PR 等仓库满 1 天后提交（2026-12-26 晚）；还没上 npm。
 适配：DSH desktop profile + dsh-pet 0.4.14（本机 Windows 实测）；其它版本/系统还没实测。
 
 ![六套衣服上身预览](docs/previews/六套上身预览.png)
