@@ -5,7 +5,7 @@
   powershell -NoProfile -ExecutionPolicy Bypass -File installer\install.ps1
 可选参数：
   -ProfileDir "C:\Users\你\.dsh\profiles\desktop"   手动指定 profile（默认自动找 desktop）
-  -TgzPath "...\huasheng-wardrobe-0.3.0.tgz"        手动指定安装包（默认找脚本旁边的 tgz）
+  -TgzPath "...\huasheng-wardrobe-0.4.0.tgz"        手动指定安装包（默认找脚本旁边的 tgz）
 #>
 [CmdletBinding()]
 param(
@@ -92,7 +92,7 @@ try {
   $profileDir = Resolve-ProfileDir $ProfileDir
   $tgz = Resolve-Tgz $TgzPath
   $tgzName = [IO.Path]::GetFileName($tgz)
-  if ($tgzName -notmatch '^huasheng-wardrobe-(\d+\.\d+\.\d+)\.tgz$') { Fail ('安装包文件名不对：' + $tgzName + '（应为 huasheng-wardrobe-0.3.0.tgz）') }
+  if ($tgzName -notmatch '^huasheng-wardrobe-(\d+\.\d+\.\d+)\.tgz$') { Fail ('安装包文件名不对：' + $tgzName + '（应为 huasheng-wardrobe-0.4.0.tgz）') }
   $expectedVersion = $Matches[1]
   Say ('→ DSH profile：' + $profileDir)
   Say ('→ 安装包：' + $tgzName + '（v' + $expectedVersion + '）')
@@ -127,7 +127,7 @@ try {
   if ([IO.Path]::GetFullPath($tgz) -ne [IO.Path]::GetFullPath($profileTgz)) { Copy-Item -LiteralPath $tgz -Destination $profileTgz -Force }
 
   Say ''
-  Say '→ 正在安装插件和六套衣服素材，可能要等 10~60 秒（看网速），请别关窗口…'
+  Say '→ 正在安装插件和八套衣服素材，可能要等 10~60 秒（看网速），请别关窗口…'
   $oldEap = $ErrorActionPreference
   $ErrorActionPreference = 'Continue'
   $code = 1
@@ -163,7 +163,7 @@ try {
   Write-Host ''
   Write-Host '接下来只差最后一步：'
   Write-Host '  1. 完全退出 DSH（托盘图标右键 → 退出；不行就用任务管理器结束 DeepSeek Harness）'
-  Write-Host '  2. 重新打开 DSH：第一次启动插件会把六套衣服铺到桌宠目录（dsh-pet 要下次启动才扫到，所以第一次装通常要开 1~2 次 DSH）'
+  Write-Host '  2. 重新打开 DSH：第一次启动插件会把八套衣服铺到桌宠目录（dsh-pet 要下次启动才扫到，所以第一次装通常要开 1~2 次 DSH）'
   Write-Host '  3. 右键桌面上的桌宠 → 菜单里多出「花生衣柜：…」——点「学院装 / 汉服 / 小鲸鱼睡衣 / 雪夜红装 / 蓝卫衣运动装 / 星夜礼服 / 原版主宠」就能换装'
   Write-Host '     当前穿的那套后面会带「✔当前」；换装失败会自动回滚，并在菜单里出现「⚠ 上次切换失败，点此重试」。'
   Write-Host ''

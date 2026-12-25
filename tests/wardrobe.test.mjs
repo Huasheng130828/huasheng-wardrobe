@@ -42,8 +42,8 @@ function makeFixture() {
   };
 }
 
-test('版本号同步：package.json 与 index.js 一致，且为 0.3.1', () => {
-  assert.equal(W.VERSION, '0.3.1');
+test('版本号同步：package.json 与 index.js 一致，且为 0.4.0', () => {
+  assert.equal(W.VERSION, '0.4.0');
   assert.equal(pkg.version, W.VERSION);
   assert.equal(pkg.type, 'module');
 });
@@ -68,7 +68,7 @@ test('installPacks：全新安装补全两套配置与素材，并写版本/完�
     assert.equal(r.integrity.files, 5);
     assert.deepEqual(r.integrity.modified, []);
     const inst = JSON.parse(readFileSync(join(fx.pluginDir, 'installed.json'), 'utf8'));
-    assert.equal(inst.version, '0.3.1');
+    assert.equal(inst.version, '0.4.0');
     assert.equal(inst.integrity.ok, true);
     assert.ok(inst.files['hs-alpha-config.json']);
     assert.ok(inst.files['hs-alpha-animation/待机呼吸.webm']);
@@ -97,7 +97,7 @@ test('升级：同步新字段/新素材，保留用户改的名字、display、
     writeFileSync(join(fx.bundled, 'hs-alpha-animation', '待机呼吸.webm'), 'alpha-v2');
     writeFileSync(join(fx.bundled, 'hs-alpha-animation', '雀跃庆祝.webm'), 'alpha-cheer-v2');
 
-    const r = W.installPacks(fx.opts({ version: '0.3.1' }));
+    const r = W.installPacks(fx.opts({ version: '0.4.0' }));
     const after = JSON.parse(readFileSync(userCfgPath, 'utf8'));
     assert.equal(after.pets[0].name, '我的学院装');
     assert.equal(after.pets[0].display, 'desktop');
@@ -113,8 +113,8 @@ test('升级：同步新字段/新素材，保留用户改的名字、display、
     assert.equal(existsSync(bak), true);
     assert.equal(readFileSync(bak, 'utf8'), 'alpha-user-custom');
     assert.equal(r.integrity.ok, true);
-    assert.equal(r.integrity.version, '0.3.1');
-    assert.equal(JSON.parse(readFileSync(join(fx.pluginDir, 'installed.json'), 'utf8')).version, '0.3.1');
+    assert.equal(r.integrity.version, '0.4.0');
+    assert.equal(JSON.parse(readFileSync(join(fx.pluginDir, 'installed.json'), 'utf8')).version, '0.4.0');
   } finally { fx.cleanup(); }
 });
 

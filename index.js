@@ -30,7 +30,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const OWNER = 'huasheng-wardrobe';
-export const VERSION = '0.3.1';
+export const VERSION = '0.4.0';
 export const BUSY_LABEL = '花生衣柜：切换中…';
 export const RETRY_LABEL = '花生衣柜：⚠ 上次切换失败，点此重试';
 export const MAIN_LABEL = '花生衣柜：原版主宠';

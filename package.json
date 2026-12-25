@@ -1,6 +1,6 @@
 {
   "name": "huasheng-wardrobe",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "description": "给 dsh-pet 的「花生衣柜」：右键一键换装；放在 pets/ 里的每一套衣服包都会自动出现在菜单里",
   "type": "module",
   "main": "index.js",
@@ -11,6 +11,7 @@
     "docs",
     "installer",
     "README.md",
+    "SALE.md",
     "PACK.md",
     "LICENSE",
     "LICENSE-ASSETS",
