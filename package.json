@@ -1,0 +1,56 @@
+{
+  "name": "huasheng-wardrobe",
+  "version": "0.3.1",
+  "description": "给 dsh-pet 的「花生衣柜」：右键一键换装；放在 pets/ 里的每一套衣服包都会自动出现在菜单里",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "pets",
+    "docs",
+    "installer",
+    "README.md",
+    "PACK.md",
+    "LICENSE",
+    "LICENSE-ASSETS",
+    "NOTICE",
+    "screenshots.json",
+    "tests",
+    "tools"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "dsh-pet": ">=0.4.8"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "author": "花生（Huashang）",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-pet",
+    "desktop-pet",
+    "wardrobe",
+    "dress",
+    "huasheng"
+  ],
+  "scripts": {
+    "check": "node --check index.js",
+    "test": "node --test tests/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Huasheng130828/huasheng-wardrobe.git"
+  },
+  "homepage": "https://github.com/Huasheng130828/huasheng-wardrobe#readme",
+  "bugs": {
+    "url": "https://github.com/Huasheng130828/huasheng-wardrobe/issues"
+  }
+}

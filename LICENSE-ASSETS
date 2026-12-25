@@ -1,0 +1,31 @@
+# 素材许可 —— CC BY-NC-SA 4.0
+
+`pets/hs-*-animation/` 下的全部动画素材（webm）以及其中呈现的「花生」四套衣服形象，采用：
+
+**Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**
+<https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans>
+
+## 署名（Attribution）
+
+- 本素材基于 [dsh-pet](https://github.com/PC2005-cloud/dsh-pet)（© 2026 PC2005-cloud，代码 MIT）的桌宠形象二创；素材动画/提示词/源视频参考其仓库。
+- 宠物形象为社区二创的 DeepSeek「大肥鱼」（鲸鱼娘），非 DeepSeek 官方形象。
+  - 原型「溟月」出自 B 站 [@上善无形](https://space.bilibili.com/4456176)
+  - DeepSeek 版（女仆鲸鱼娘）设计出自 B 站 [@ZipZipPipe](https://space.bilibili.com/4168597)
+- 大肥鱼形象遵守 CC BY-NC-SA 4.0，**不可以任何形式商业化**；二创在公开渠道须署名原作者（见上）。
+- 四套花生衣服立绘：2026-12-17 由 Beatra `qwen-image-3.0` 图生图编辑制作；待机/动作动画由 2D 骨骼引擎、Pillow、ffmpeg 渲染；换装流程参考 [pet-dress](https://github.com/Yuhuan-zz/pet-dress)（代码 MIT，素材 CC BY-NC 4.0）。
+
+## 你可以
+
+- 非商业地使用、修改、分享本素材；
+- 改编、换皮、做二创——**公开渠道请署名**上述原作者并保留本许可；
+- 把四套衣服用于自己的 dsh-pet 桌宠。
+
+## 你不可以
+
+- 商用（出售素材、付费插件、付费定制、带货等任何商业化形式）；
+- 不加署名地公开转载；
+- 追加限制他人合法使用（相同方式共享）。
+
+## 免责
+
+本项目为非官方同人作品，不代表 DeepSeek、dsh-pet、pet-dress 或形象原作者的任何官方立场或背书。

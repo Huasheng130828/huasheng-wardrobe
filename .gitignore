@@ -1,0 +1,8 @@
+node_modules/
+_tmp/
+dist/
+dist-staging/
+shop/
+*.tgz
+*.zip
+.gh-token

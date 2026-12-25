@@ -1,0 +1,19 @@
+huasheng-wardrobe（花生衣柜）
+Copyright (c) 2026 花生 (huasheng)
+Code license: MIT (see LICENSE)
+Asset license: CC BY-NC-SA 4.0 (see LICENSE-ASSETS)
+
+Credits / attribution:
+- dsh-pet (desktop pet plugin & character) — © 2026 PC2005-cloud, MIT
+  https://github.com/PC2005-cloud/dsh-pet
+- Character "大肥鱼" / 鲸鱼娘:
+  * original "溟月" by 上善无形 (Bilibili): https://space.bilibili.com/4456176
+  * DeepSeek maid whale-girl design by ZipZipPipe (Bilibili): https://space.bilibili.com/4168597
+  * CC BY-NC-SA 4.0 — non-commercial; derivatives must attribute.
+- Wardrobe approach (dsh-pet pet packs + third-party menu API + pet-display):
+  inspired by pet-dress — https://github.com/Yuhuan-zz/pet-dress (MIT code; its assets CC BY-NC 4.0)
+  our index.js is an independent rewrite, not copied from pet-dress.
+- Outfit illustrations generated with Beatra qwen-image-3.0 (image-to-image), 2026-12-17.
+- Idle/action webm rendered with the local 2D rig engine, Pillow & ffmpeg.
+
+Not affiliated with / endorsed by DeepSeek, dsh-pet, pet-dress or the character authors.
